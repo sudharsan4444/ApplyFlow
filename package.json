@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev:local": "node local.js",
+    "dev:atlas": "node --env-file=server/.env local.js --atlas",
+    "test": "npm test -w server",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "test:local": "node smoke-local.js",
+    "test:ui": "node ui-test.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.2"
+  },
+  "type": "module"
+}
